@@ -66,7 +66,7 @@ export default function LandingPage() {
           href: "tel:0364278489",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/a-high-end-clean-modern-home-interior-wi-1774884184296-c719bbc9.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/a-high-end-clean-modern-home-interior-wi-1774884184296-c719bbc9.png?_wi=1"
       imageAlt="Professional plumbing services in Devonport"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -130,7 +130,7 @@ export default function LandingPage() {
             "24/7",
             "Rapid",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png?_wi=1",
         },
         {
           id: "s2",
@@ -139,7 +139,7 @@ export default function LandingPage() {
             "High-Pressure",
             "Advanced",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png?_wi=2",
         },
         {
           id: "s3",
@@ -148,7 +148,7 @@ export default function LandingPage() {
             "Precision",
             "Non-Invasive",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png?_wi=3",
         },
         {
           id: "s4",
@@ -157,7 +157,7 @@ export default function LandingPage() {
             "Installation",
             "Service",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png?_wi=4",
         },
         {
           id: "s5",
@@ -166,7 +166,7 @@ export default function LandingPage() {
             "Routine",
             "Preventative",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png?_wi=5",
         },
         {
           id: "s6",
@@ -175,7 +175,7 @@ export default function LandingPage() {
             "Premium",
             "Quality",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png?_wi=6",
         },
       ]}
       title="Professional Services"
@@ -204,7 +204,7 @@ export default function LandingPage() {
       ]}
       mediaAnimation="blur-reveal"
       metricsAnimation="slide-up"
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/a-high-end-clean-modern-home-interior-wi-1774884184296-c719bbc9.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/a-high-end-clean-modern-home-interior-wi-1774884184296-c719bbc9.png?_wi=2"
     />
   </div>
 
@@ -219,7 +219,7 @@ export default function LandingPage() {
           name: "Sarah J.",
           role: "Homeowner",
           testimonial: "Arrived within an hour and fixed the issue quickly. Friendly and professional.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/professional-headshot-of-a-happy-homeown-1774884189746-62690369.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/professional-headshot-of-a-happy-homeown-1774884189746-62690369.png?_wi=1",
         },
         {
           id: "t2",
@@ -247,7 +247,7 @@ export default function LandingPage() {
           name: "Jane L.",
           role: "Property Manager",
           testimonial: "Consistent, high-quality work every single time.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/professional-headshot-of-a-happy-homeown-1774884189746-62690369.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/professional-headshot-of-a-happy-homeown-1774884189746-62690369.png?_wi=2",
         },
       ]}
       title="Trusted by Locals"
