@@ -66,7 +66,7 @@ export default function LandingPage() {
           href: "tel:0364278489",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/a-high-end-clean-modern-home-interior-wi-1774884184296-c719bbc9.png?_wi=1"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/uploaded-1774938823908-o8f68qkz.webp"
       imageAlt="Professional plumbing services in Devonport"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -130,7 +130,7 @@ export default function LandingPage() {
             "24/7",
             "Rapid",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png?_wi=1",
+          imageSrc: "http://img.b2bpic.net/free-photo/fashion-portrait-young-elegant-woman_1328-2743.jpg?id=6022395",
         },
         {
           id: "s2",
@@ -139,7 +139,7 @@ export default function LandingPage() {
             "High-Pressure",
             "Advanced",
           ],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BfdaszZl4c6By6iAitTEZU2GPo/icon-of-a-wrench-crossing-a-pipe-in-mini-1774884182076-b2727da0.png?_wi=2",
+          imageSrc: "http://img.b2bpic.net/free-photo/axelborg-towers-modern-architecture_181624-37834.jpg?id=15036385",
         },
         {
           id: "s3",
